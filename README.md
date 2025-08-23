@@ -110,6 +110,4 @@ Examples:
 - Empty docs: Ensure the input path is correct and contains .py files.
 - Rate limits: Add sleeps or lower concurrency if implemented.
 
-***
 
-Want me to tailor this README to the repo’s exact structure and commands? Share the current file tree and any CLI scripts or key filenames used.
